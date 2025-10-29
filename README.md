@@ -48,7 +48,32 @@ The backend is written in Java (Servlet/JSP) and the frontend uses HTML/CSS/JS f
 
   - Export student data to CSV/Excel or generate PDF reports.
 
-- Author: Mahesh vasanth V
+🧩 Project Structure
+
+    student-admission-register/
+│
+├── backend/
+│   ├── src/
+│   │   ├── main/java/com/admissionregister/
+│   │   │   ├── controller/
+│   │   │   ├── model/
+│   │   │   ├── repository/
+│   │   │   ├── service/
+│   │   │   └── StudentAdmissionApplication.java
+│   │   └── resources/
+│   │       ├── application.properties
+│   │       └── static/
+│   └── pom.xml
+│
+├── frontend/
+│   ├── src/
+│   ├── package.json
+│   └── public/
+│
+└── README.md
+
+
+  Author: Mahesh vasanth V
   GitHub: @Mahesh4305s
 
 
